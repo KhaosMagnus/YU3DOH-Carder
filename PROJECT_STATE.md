@@ -5,6 +5,26 @@ artifact_type: project_state
 status: ACTIVE
 protocol_version: 1.0
 
+## Current authoritative checkpoint — PC-005 / 2026-12-20
+
+This block supersedes older mutable index status entries below, not their frozen source artifacts. Historical text is retained verbatim in the prior revision and below; follow the exact latest disposition for each workstream.
+
+- PROJECT_CONTROL / PC-005 — ACTIVE, Owner-designated successor of PC-004 (conversation limit, Owner-reported). See `control/PC-005_SUCCESSION.md` and `chats/instances/PC-005.md`.
+- PC-004 — SUPERSEDED / conversation limit; reconstructed predecessor record `chats/instances/PC-004.md`. PC-003 is historical, not a concurrent coordinator.
+- Recovery baseline CONTROL: `a40226994999621435d58984899956f3570609e6`. Current product P: `feature/workspace-v0.1 @ e11579950ef7ed20e4b6eeee88f9c3597c1f074b`; main M: `54cc3aad246c89a29f2a18be63c539db68cae041`; RUN 026 source still equals P. Both product refs read independently for succession, not admission.
+- RUN 026 / CR-0002 CLOSED / INTEGRATED / EXTERNAL QA PASS on P; CR-0001 v22 unchanged. No new product work or main integration authorized.
+- RH-001 Owner grant: `control/PC-004_RH001_OWNER_AUTHORIZATION.md` / GRANTED — BOUNDED.
+- RH-01 CLOSED / PASS DOCUMENTAL (RQA-001 D01–D12 12/12; six documentary findings closed); `runs/PC-004_RH001_R3_PASS_DOCUMENTARY_DISPOSITION.md`. R3 blob `c58c218c16efd4a55968c261275c606ac36e47b7`, SHA-256 `a617087fcb5b9ab0d8e32d2ce41dc310b89c8d2d40504801d9c6338a52e043fd`.
+- RHE-001 ENV-PREFLIGHT-001 original received and verified; assignment CLOSED / ENVIRONMENT UNAVAILABLE. See `runs/PC-005_RH002_RHE001_PREFLIGHT_DISPOSITION.md`.
+- RH-02 ENV-BLOCKED / 0/8 PASS, 8/8 BLOCKED, 0 FAIL; 31/31 NOT_TESTED. RH-03 NOT STARTED. Candidate frozen; no environment admission or product test activation. Independent environment review pending real evidence.
+- Next RH Owner decision: designate actual disposable test bank, operator and separate reviewer/custodian; missing staging or non-product qualification requires separate bounded authorization. No VM/configuration/cache/browser/network/product operation authorized by this checkpoint.
+- PP-002 Gate C/final REVISE; Q01 offline accepted, no live integration; Q02-PROT-001 and ONLINE-1C-A2 NO-GO, protocols frozen. S1/S2 unproven, S3–S6 unexecuted.
+- A1-PRE-EVID-001 report exists at CONTROL `f82a4203a736fb9a26ca3c65e87d6309c6d66010`, blob `c9eb7de3889bd68f2834ad1fab6cf5ba4f488712`: documentary feasibility complete/material access gaps; eight proof results NOT_TESTED. A later formal acceptance or A1-SRC-ID-PLAN authority is not evidenced by the current Git control tree; reconcile separately before any follow-on action. DQA-012 inactive.
+- ONLINE-1B terminal lab-scoped PASS; ONLINE-1C-A1 INCONCLUSIVE / DO NOT RETRY; ROUTE-001 documentary closure; SUPPORT-R1 single-use authorized at `d43c8095f7889e4c620795dd160ef20ccc9e64d1`. Current main repository does not establish its terminal result. Treat as recovery/readback only; no repeat or external contact. Provider/issuer/CAS evidence unresolved in verified control. GOV-BRANCH-001 DEFERRED.
+- No automatic assignment or expanded scope follows from succession.
+
+## Historical project-state entries (preserved from predecessor)
+
 ## Product refs
 
 main:

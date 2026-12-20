@@ -3,11 +3,20 @@
 status: ACTIVE
 protocol_version: 1.0
 
+## Current coordination — 2026-12-20
+
+PC-005 is the sole current PROJECT_CONTROL successor; statuses and assignments in the retained historical sections below are not active authorizations. See `control/PC-005_SUCCESSION.md`, `chats/instances/PC-005.md` and `runs/PC-005_RH002_RHE001_PREFLIGHT_DISPOSITION.md`.
+
 | Instance | Role | Status | Current / last assignment | Evidence status |
 |---|---|---|---|---|
-| PC-003 | PROJECT_CONTROL | ACTIVE | P1-DES first synthetic rehearsal documentary design authorized and routed to PP-002 | DQA-012 remains inactive; Erebo/Alucard unqualified; technical NO-GO |
+| PC-005 | PROJECT_CONTROL | ACTIVE | Successor of PC-004; RH-02 ENV-BLOCKED | RHE original verified; 8/8 blocked; 31/31 NOT_TESTED |
+| PC-004 | PROJECT_CONTROL | SUPERSEDED / OWNER-REPORTED LIMIT | RH-01 documentary closure and RHE preflight transfer | Historical control records preserved; reconstructed instance record |
+| PC-003 | PROJECT_CONTROL | HISTORICAL / SUPERSEDED | Predecessor coordination | Prior instance and frozen records retained |
+| RHD-001 | RELEASE_DESIGN | COMPLETE / R3 ACCEPTED | RH-01 contract R3 | Frozen contract; independent documentary PASS |
+| RQA-001 | INDEPENDENT_RELEASE_QA | RH-01 COMPLETE / DOCUMENTARY PASS | R3 D01–D12 PASS; environmental QA not assigned here | 0 residual documentary findings; no technical PASS |
+| RHE-001 | RELEASE_EXECUTOR | PREFLIGHT COMPLETE / BLOCKED | PC-004-RH002-RHE001-ENV-PREFLIGHT-001 | Original verified by PC-005; no actual bank or technical tests |
 | PC-002 | PROJECT_CONTROL | COMPLETE / ROLLED OVER | PP-002 Gate C intake predecessor | Succeeded by PC-003; history retained |
-| PP-002 | PROTOCOL_PORTABILITY | A1-P1-DES-001 AUTHORIZED / AWAITING TRANSFER | One documentary bounded synthetic provenance/recovery rehearsal specification | No equipment access, software, media transfer or prototype |
+| PP-002 | PROTOCOL_PORTABILITY | A1-PRE-EVID-001 REPORT DELIVERED / COORDINATOR DISPOSITION NOT EVIDENCED | Documentary feasibility report f82a4203a736fb9a26ca3c65e87d6309c6d66010 | Material gaps; no technical GO, Q02-PROT-001 NO-GO |
 | DQA-011 | DESIGN_QA | A1-F0-DQA-001 COMPLETE / INCONCLUSIVE | F0-Q01,Q03–Q10 PASS bounded; Q02/U1–U7 INCONCLUSIVE @ 93f13b24 | Source fidelity gap OPEN, assignment CLOSED; no security GO |
 | DQA-010 | DESIGN_QA | C2-DQA-001 COMPLETE / INDEPENDENT DESIGN QA PASS | All C2-Q01–Q12 PASS; report @ 6a8ed166 | H01–H03 blocking future implementation; S1/S2 NO-GO |
 | DQA-009 | DESIGN_QA | I-DQA-001 COMPLETE / INDEPENDENT EVIDENCE QA PASS | IR01–IR08 and 13 record hashes; report ff4db019 | G01–G03 HIGH readiness gaps; no S1/S2 proof |
@@ -512,7 +521,7 @@ Rollover publication:
 S02 route:
 routing/ROUTE-PP-002-GATE-C-S02.md
 
-Current Project Control: PC-003 (PC-002 rolled over)
+Historical Gate C Project Control: PC-003 (PC-002 rolled over); PC-005 is current
 Gate C authority: control/PP-002_GATE-C_AUTHORIZATION.md
 Gate C route: routing/ROUTE-PP-002-GATE-C.md
 
